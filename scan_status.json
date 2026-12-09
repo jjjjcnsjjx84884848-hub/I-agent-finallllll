@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-09T02:35:27+00:00",
-  "finished_at": "2026-12-09T02:35:32+00:00",
+  "started_at": "2026-12-09T16:36:44+00:00",
+  "finished_at": "2026-12-09T16:36:48+00:00",
   "sources": {
-    "Remotive": 15,
+    "Remotive": 13,
     "Remote OK": 100,
     "We Work Remotely": 100
   },
-  "received_total": 215,
-  "unique_total": 212,
-  "passed_filters": 102,
+  "received_total": 213,
+  "unique_total": 211,
+  "passed_filters": 108,
   "saved_total": 1000,
   "errors": []
 }
