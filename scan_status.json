@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-30T23:49:33+00:00",
-  "finished_at": "2026-12-30T23:49:37+00:00",
+  "started_at": "2026-12-31T02:39:31+00:00",
+  "finished_at": "2026-12-31T02:39:36+00:00",
   "sources": {
     "Remotive": 10,
     "Remote OK": 100,
@@ -8,7 +8,7 @@
   },
   "received_total": 210,
   "unique_total": 209,
-  "passed_filters": 111,
+  "passed_filters": 109,
   "saved_total": 1000,
   "errors": []
 }
